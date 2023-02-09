@@ -1,0 +1,1 @@
+Test of Git Wiki. There is nothing important on this page
